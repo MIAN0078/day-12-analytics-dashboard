@@ -1,0 +1,24 @@
+
+.orders-page {
+  width: 100%;
+}
+
+.orders-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.orders-table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+  .orders-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

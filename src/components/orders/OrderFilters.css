@@ -1,0 +1,50 @@
+
+.orders-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+  background: #ffffff;
+  padding: 18px;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+}
+
+.order-search,
+.order-status-filter {
+  padding: 12px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  color: #334155;
+  font-size: 14px;
+}
+
+.order-search {
+  width: 100%;
+  max-width: 400px;
+}
+
+.order-search:focus,
+.order-status-filter:focus {
+  border-color: #4f46e5;
+}
+
+.order-status-filter {
+  min-width: 160px;
+}
+
+@media (max-width: 600px) {
+  .orders-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .order-search,
+  .order-status-filter {
+    max-width: 100%;
+    width: 100%;
+  }
+}

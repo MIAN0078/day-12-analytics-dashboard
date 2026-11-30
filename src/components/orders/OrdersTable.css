@@ -1,0 +1,129 @@
+
+.orders-table-card {
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.orders-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px;
+  border-bottom: 1px solid #e8eaf0;
+}
+
+.orders-table-header h3 {
+  margin: 0;
+  color: #172033;
+  font-size: 17px;
+}
+
+.orders-table-header span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.orders-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+  text-align: left;
+}
+
+.orders-table th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 15px 18px;
+  white-space: nowrap;
+}
+
+.orders-table td {
+  padding: 16px 18px;
+  border-top: 1px solid #f1f5f9;
+  color: #475569;
+  font-size: 13px;
+}
+
+.orders-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.empty-orders {
+  text-align: center;
+  padding: 35px !important;
+  color: #94a3b8 !important;
+}
+
+.orders-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 22px;
+  border-top: 1px solid #e8eaf0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.orders-pagination div {
+  display: flex;
+  gap: 8px;
+}
+
+.orders-pagination button {
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: #475569;
+  padding: 8px 13px;
+  border-radius: 7px;
+}
+
+.orders-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.orders-pagination button:not(:disabled):hover {
+  background: #4f46e5;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .orders-table-header,
+  .orders-pagination {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+}
+
+.order-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.order-status.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.order-status.pending {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.order-status.cancelled {
+  background: #fee2e2;
+  color: #b91c1c;
+}

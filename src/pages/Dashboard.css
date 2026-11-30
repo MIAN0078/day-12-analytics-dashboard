@@ -1,0 +1,36 @@
+
+.page-container {
+  width: 100%;
+  min-width: 0;
+}
+
+.welcome-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.welcome-section h2 {
+  color: #172033;
+  font-size: 21px;
+  margin: 0 0 7px;
+}
+
+.welcome-section p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin: 0;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
